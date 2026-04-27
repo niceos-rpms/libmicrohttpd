@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libmicrohttpd:libmicrohttpd:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gnutls-devel",
+      "libtool"
+    ],
+    "Requires": [
+      "gnutls",
+      "libmicrohttpd = 1.0.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libmicrohttpd@1.0.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "afc34af9edae77e1356e07a379aef00856b2050c3abf7bf14cdda9147acc08a6",
+  "metadata_format": 2,
+  "package_dir": "libmicrohttpd",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libmicrohttpd.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libmicrohttpd-1.0.1.tar.gz",
+        "gost12": "a0b4955c40afdb9e2654a445905ba3710c77e12951e5fcbcd9afe27578072943",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libmicrohttpd-1.0.1.tar.gz",
+        "remote_url": "https://ftp.gnu.org/gnu/libmicrohttpd/libmicrohttpd-1.0.1.tar.gz",
+        "sha256": "a89e09fc9b4de34dde19f4fcb4faaa1ce10299b9908db1132bbfa1de47882b94",
+        "size": 2239593,
+        "token": "https://ftp.gnu.org/gnu/libmicrohttpd/libmicrohttpd-1.0.1.tar.gz",
+        "wanted": "libmicrohttpd-1.0.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.0.1-1",
+    "gost12": "c730296de351a752f39df5586c08d9cde29e522220964b8902dcabb729fefd92",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "libmicrohttpd",
+    "preprocessed_sha256": "31b8064012c34a1952c4a684891ba58f7489cabc10e028e71909ede58aa1cd84",
+    "release": "1",
+    "sha256": "7a85adcc26e5931e7e0c8454a7e834bb3513b8dc88f52d160a3931b8e0493b9d",
+    "summary": "Library for creating a lightweight HTTP server",
+    "url": "https://www.gnu.org/software/libmicrohttpd/",
+    "version": "1.0.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.gnu.org"
+    ]
+  }
+}
