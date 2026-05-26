@@ -1,5 +1,9 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:libmicrohttpd-1.0.1.tar.gz",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "libmicrohttpd",
     "package_fields": {
@@ -42,10 +46,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "7a85adcc26e5931e7e0c8454a7e834bb3513b8dc88f52d160a3931b8e0493b9d",
+      "changed_vs_lock": true,
+      "dst_sha256": "5c184b271a1268d0c5f1170d30e1ede4955b5ddc8c3b3a03a19cff727bcea6aa",
       "exists_in_core": true,
-      "new_sha256": "7a85adcc26e5931e7e0c8454a7e834bb3513b8dc88f52d160a3931b8e0493b9d",
+      "new_sha256": "5c184b271a1268d0c5f1170d30e1ede4955b5ddc8c3b3a03a19cff727bcea6aa",
       "old_lock_sha256": "7a85adcc26e5931e7e0c8454a7e834bb3513b8dc88f52d160a3931b8e0493b9d"
     },
     "spec_file": "libmicrohttpd.spec",
@@ -59,5 +63,5 @@
   },
   "mode": "update",
   "package": "libmicrohttpd",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260526T122551Z"
 }

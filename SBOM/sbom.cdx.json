@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "7a85adcc26e5931e7e0c8454a7e834bb3513b8dc88f52d160a3931b8e0493b9d"
+          "value": "5c184b271a1268d0c5f1170d30e1ede4955b5ddc8c3b3a03a19cff727bcea6aa"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "afc34af9edae77e1356e07a379aef00856b2050c3abf7bf14cdda9147acc08a6"
+          "value": "8427983b2fc28bd6489e354a288528b2089dcd197f690842ab38c8f1e3733e86"
         }
       ],
       "purl": "pkg:rpm/libmicrohttpd@1.0.1-1",
@@ -94,11 +94,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "7a85adcc26e5931e7e0c8454a7e834bb3513b8dc88f52d160a3931b8e0493b9d"
+          "value": "5c184b271a1268d0c5f1170d30e1ede4955b5ddc8c3b3a03a19cff727bcea6aa"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "afc34af9edae77e1356e07a379aef00856b2050c3abf7bf14cdda9147acc08a6"
+          "value": "8427983b2fc28bd6489e354a288528b2089dcd197f690842ab38c8f1e3733e86"
         }
       ],
       "purl": "pkg:rpm/libmicrohttpd@1.0.1-1",

@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "libmicrohttpd.spec",
-    "gost12": "c730296de351a752f39df5586c08d9cde29e522220964b8902dcabb729fefd92",
-    "preprocessed_sha256": "31b8064012c34a1952c4a684891ba58f7489cabc10e028e71909ede58aa1cd84",
-    "sha256": "7a85adcc26e5931e7e0c8454a7e834bb3513b8dc88f52d160a3931b8e0493b9d"
+    "gost12": "f3911705a4791b99abb4b0e106f379a9a9b096aec33ebc73a3b7c9d686658526",
+    "preprocessed_sha256": "43e1cb4043c161b066589039b2f3b9ff2111e8c504bb305c53a534ead253f9f5",
+    "sha256": "5c184b271a1268d0c5f1170d30e1ede4955b5ddc8c3b3a03a19cff727bcea6aa"
   }
 }
