@@ -57,6 +57,9 @@ autoreconf -fi
 
 mkdir -pv build64
 pushd build64
+# CVE-2025-59777 / CVE-2025-62689 affect only experimental libmicrohttpd_ws.so
+# built with --enable-experimental. Do not enable experimental WebSocket library
+# in stable NICE.OS builds.
 %configure64 --disable-static --with-gnutls --enable-https=yes
 %make_build
 popd
